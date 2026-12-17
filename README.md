@@ -60,6 +60,10 @@ Public Monitor - Automation
   - **` repositories`**: Pasta de comunicação com dados.
     - **` opportunityRepository.py`**: Executa a leitura, gravação e verificação de duplicidades no arquivo ou banco de dados.
 
+  ## Preview
+<img width="1362" height="602" src="https://github.com/user-attachments/assets/f2f0acee-0b3a-4c9a-a263-a33df89c055f" />
+
+
   ### Como executar
  
    ```bash
